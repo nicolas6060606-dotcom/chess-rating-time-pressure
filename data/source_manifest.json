@@ -1,0 +1,502 @@
+{
+  "repository": "Lichess/standard-chess-games",
+  "revision": "de4e636eddf568a9394cc01fb0b9e1da04a6babf",
+  "license": "CC0-1.0",
+  "seed": 49127,
+  "month_shard_counts": {
+    "2025-01": 72,
+    "2025-05": 67,
+    "2025-09": 62
+  },
+  "shards_per_month": 8,
+  "groups_per_shard": 6,
+  "rows_per_group": 1000,
+  "source_columns": [
+    "Event",
+    "Site",
+    "Result",
+    "WhiteTitle",
+    "BlackTitle",
+    "WhiteElo",
+    "BlackElo",
+    "UTCDate",
+    "UTCTime",
+    "Termination",
+    "TimeControl"
+  ],
+  "sampled_rows": 144000,
+  "ordered_csv_sha256": "fb480bc1b18dcb3c982639c79fc526b13f85a537955e10c6503844759e2a3c3a",
+  "schema": {
+    "Event": "string",
+    "Site": "string",
+    "Result": "string",
+    "WhiteTitle": "string",
+    "BlackTitle": "string",
+    "WhiteElo": "int16",
+    "BlackElo": "int16",
+    "UTCDate": "date32[day]",
+    "UTCTime": "time32[ms]",
+    "Termination": "string",
+    "TimeControl": "string",
+    "source_shard": "string",
+    "source_row_group": "int32"
+  },
+  "shards": [
+    {
+      "month": "2025-01",
+      "shard": "2025-01/train-00003-of-00072",
+      "path": "data/year=2025/month=01/train-00003-of-00072.parquet",
+      "size_bytes": 1023529837,
+      "git_blob_oid": "80cb7b63d52755c37e45f3cfdfb1e99dc59dc519",
+      "shard_rows": 1394617,
+      "full_row_groups": 1394,
+      "sampled_row_groups": [
+        190,
+        378,
+        615,
+        832,
+        1142,
+        1263
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 5962278
+    },
+    {
+      "month": "2025-01",
+      "shard": "2025-01/train-00039-of-00072",
+      "path": "data/year=2025/month=01/train-00039-of-00072.parquet",
+      "size_bytes": 1014736179,
+      "git_blob_oid": "d21a2db31b985098877884e8702fa38882552526",
+      "shard_rows": 1394616,
+      "full_row_groups": 1394,
+      "sampled_row_groups": [
+        168,
+        448,
+        521,
+        784,
+        1143,
+        1221
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 5895307
+    },
+    {
+      "month": "2025-01",
+      "shard": "2025-01/train-00043-of-00072",
+      "path": "data/year=2025/month=01/train-00043-of-00072.parquet",
+      "size_bytes": 1018769925,
+      "git_blob_oid": "74b67700460c89b5c385a823b946239d4eb4c053",
+      "shard_rows": 1394616,
+      "full_row_groups": 1394,
+      "sampled_row_groups": [
+        201,
+        378,
+        472,
+        895,
+        1098,
+        1372
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 5783185
+    },
+    {
+      "month": "2025-01",
+      "shard": "2025-01/train-00048-of-00072",
+      "path": "data/year=2025/month=01/train-00048-of-00072.parquet",
+      "size_bytes": 1015899652,
+      "git_blob_oid": "095d549510ce3c9c5293cc2cf38e969f477d16e5",
+      "shard_rows": 1394616,
+      "full_row_groups": 1394,
+      "sampled_row_groups": [
+        147,
+        377,
+        585,
+        873,
+        1159,
+        1326
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 6017087
+    },
+    {
+      "month": "2025-01",
+      "shard": "2025-01/train-00049-of-00072",
+      "path": "data/year=2025/month=01/train-00049-of-00072.parquet",
+      "size_bytes": 998873508,
+      "git_blob_oid": "3e4d2a1161433c579fd70aba59bb315ab906123f",
+      "shard_rows": 1394616,
+      "full_row_groups": 1394,
+      "sampled_row_groups": [
+        1,
+        349,
+        612,
+        817,
+        1020,
+        1304
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 5858536
+    },
+    {
+      "month": "2025-01",
+      "shard": "2025-01/train-00053-of-00072",
+      "path": "data/year=2025/month=01/train-00053-of-00072.parquet",
+      "size_bytes": 1015200010,
+      "git_blob_oid": "94700298e36ca6fc1a8a9866c155b212d01e43e3",
+      "shard_rows": 1394616,
+      "full_row_groups": 1394,
+      "sampled_row_groups": [
+        72,
+        294,
+        615,
+        883,
+        1023,
+        1225
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 5854080
+    },
+    {
+      "month": "2025-01",
+      "shard": "2025-01/train-00061-of-00072",
+      "path": "data/year=2025/month=01/train-00061-of-00072.parquet",
+      "size_bytes": 1007629509,
+      "git_blob_oid": "14d18b36500b3b0797ca2fd5b2cd8e5d54405393",
+      "shard_rows": 1394616,
+      "full_row_groups": 1394,
+      "sampled_row_groups": [
+        150,
+        307,
+        658,
+        797,
+        1118,
+        1218
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 5825788
+    },
+    {
+      "month": "2025-01",
+      "shard": "2025-01/train-00062-of-00072",
+      "path": "data/year=2025/month=01/train-00062-of-00072.parquet",
+      "size_bytes": 1019504716,
+      "git_blob_oid": "d17e6b9d2d8a93e3e41216ca63e449acc56af305",
+      "shard_rows": 1394616,
+      "full_row_groups": 1394,
+      "sampled_row_groups": [
+        35,
+        423,
+        583,
+        924,
+        974,
+        1191
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 5970657
+    },
+    {
+      "month": "2025-05",
+      "shard": "2025-05/train-00005-of-00067",
+      "path": "data/year=2025/month=05/train-00005-of-00067.parquet",
+      "size_bytes": 1016874011,
+      "git_blob_oid": "cf2310057e531c76b4cf08be9187e14203bcc8cb",
+      "shard_rows": 1404002,
+      "full_row_groups": 1404,
+      "sampled_row_groups": [
+        232,
+        410,
+        535,
+        902,
+        999,
+        1339
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 5772805
+    },
+    {
+      "month": "2025-05",
+      "shard": "2025-05/train-00006-of-00067",
+      "path": "data/year=2025/month=05/train-00006-of-00067.parquet",
+      "size_bytes": 1023015507,
+      "git_blob_oid": "988f879b7be95f44ee3d34619b2c79ace9ed2e15",
+      "shard_rows": 1404002,
+      "full_row_groups": 1404,
+      "sampled_row_groups": [
+        12,
+        272,
+        515,
+        878,
+        945,
+        1364
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 5978252
+    },
+    {
+      "month": "2025-05",
+      "shard": "2025-05/train-00036-of-00067",
+      "path": "data/year=2025/month=05/train-00036-of-00067.parquet",
+      "size_bytes": 1019621412,
+      "git_blob_oid": "437cb09dff5a630fbcccb83e76627b664cc9830a",
+      "shard_rows": 1404002,
+      "full_row_groups": 1404,
+      "sampled_row_groups": [
+        135,
+        381,
+        699,
+        913,
+        1093,
+        1337
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 5865197
+    },
+    {
+      "month": "2025-05",
+      "shard": "2025-05/train-00037-of-00067",
+      "path": "data/year=2025/month=05/train-00037-of-00067.parquet",
+      "size_bytes": 1016285225,
+      "git_blob_oid": "b49974e208cecb986edb2a31e1a99b64655dfcf2",
+      "shard_rows": 1404002,
+      "full_row_groups": 1404,
+      "sampled_row_groups": [
+        65,
+        454,
+        500,
+        899,
+        1073,
+        1302
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 5759994
+    },
+    {
+      "month": "2025-05",
+      "shard": "2025-05/train-00038-of-00067",
+      "path": "data/year=2025/month=05/train-00038-of-00067.parquet",
+      "size_bytes": 1022236559,
+      "git_blob_oid": "0094e8d9d20342de536b651876c774a4fd82df61",
+      "shard_rows": 1404002,
+      "full_row_groups": 1404,
+      "sampled_row_groups": [
+        64,
+        266,
+        645,
+        925,
+        1146,
+        1275
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 5915236
+    },
+    {
+      "month": "2025-05",
+      "shard": "2025-05/train-00053-of-00067",
+      "path": "data/year=2025/month=05/train-00053-of-00067.parquet",
+      "size_bytes": 1024372894,
+      "git_blob_oid": "13fcfb910d33e3f60c530cc757ce6ee107a6f3b9",
+      "shard_rows": 1404001,
+      "full_row_groups": 1404,
+      "sampled_row_groups": [
+        227,
+        458,
+        680,
+        850,
+        979,
+        1244
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 5806194
+    },
+    {
+      "month": "2025-05",
+      "shard": "2025-05/train-00061-of-00067",
+      "path": "data/year=2025/month=05/train-00061-of-00067.parquet",
+      "size_bytes": 1008392218,
+      "git_blob_oid": "60b2f439ec1ca41f9c4170f8b1436803faa764b0",
+      "shard_rows": 1404001,
+      "full_row_groups": 1404,
+      "sampled_row_groups": [
+        112,
+        258,
+        553,
+        815,
+        1015,
+        1217
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 5704258
+    },
+    {
+      "month": "2025-05",
+      "shard": "2025-05/train-00062-of-00067",
+      "path": "data/year=2025/month=05/train-00062-of-00067.parquet",
+      "size_bytes": 1022574513,
+      "git_blob_oid": "6cbab96c26b8ca49b446a4c248a4a6491f8a2f87",
+      "shard_rows": 1404001,
+      "full_row_groups": 1404,
+      "sampled_row_groups": [
+        214,
+        397,
+        573,
+        933,
+        1143,
+        1357
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 5819026
+    },
+    {
+      "month": "2025-09",
+      "shard": "2025-09/train-00002-of-00062",
+      "path": "data/year=2025/month=09/train-00002-of-00062.parquet",
+      "size_bytes": 1002429757,
+      "git_blob_oid": "d6b2b97f2b8433b788e704874edd4cfcb229f5d2",
+      "shard_rows": 1404031,
+      "full_row_groups": 1404,
+      "sampled_row_groups": [
+        106,
+        405,
+        561,
+        840,
+        1157,
+        1315
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 6152212
+    },
+    {
+      "month": "2025-09",
+      "shard": "2025-09/train-00003-of-00062",
+      "path": "data/year=2025/month=09/train-00003-of-00062.parquet",
+      "size_bytes": 1010457482,
+      "git_blob_oid": "6d310dd1e457cb94f22a559ceaf03baab10f1cd7",
+      "shard_rows": 1404031,
+      "full_row_groups": 1404,
+      "sampled_row_groups": [
+        118,
+        307,
+        684,
+        837,
+        1005,
+        1387
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 6042153
+    },
+    {
+      "month": "2025-09",
+      "shard": "2025-09/train-00012-of-00062",
+      "path": "data/year=2025/month=09/train-00012-of-00062.parquet",
+      "size_bytes": 1011181806,
+      "git_blob_oid": "cd00c8ab5976fbbcd8f36c1609b61b746a03ddb3",
+      "shard_rows": 1404031,
+      "full_row_groups": 1404,
+      "sampled_row_groups": [
+        92,
+        453,
+        606,
+        708,
+        982,
+        1315
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 6006239
+    },
+    {
+      "month": "2025-09",
+      "shard": "2025-09/train-00016-of-00062",
+      "path": "data/year=2025/month=09/train-00016-of-00062.parquet",
+      "size_bytes": 1011359275,
+      "git_blob_oid": "0f805bc760dd524d42c0f1c3148a2cd79bc8ac53",
+      "shard_rows": 1404031,
+      "full_row_groups": 1404,
+      "sampled_row_groups": [
+        222,
+        234,
+        693,
+        907,
+        1058,
+        1358
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 6155316
+    },
+    {
+      "month": "2025-09",
+      "shard": "2025-09/train-00017-of-00062",
+      "path": "data/year=2025/month=09/train-00017-of-00062.parquet",
+      "size_bytes": 1003000055,
+      "git_blob_oid": "15e91dad23f64a98c7ef8dfc44b788a142a2b658",
+      "shard_rows": 1404031,
+      "full_row_groups": 1404,
+      "sampled_row_groups": [
+        24,
+        321,
+        650,
+        773,
+        955,
+        1254
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 5934559
+    },
+    {
+      "month": "2025-09",
+      "shard": "2025-09/train-00020-of-00062",
+      "path": "data/year=2025/month=09/train-00020-of-00062.parquet",
+      "size_bytes": 1014779422,
+      "git_blob_oid": "9702df72ae6de7cde87ec418cd90e1027b53de98",
+      "shard_rows": 1404031,
+      "full_row_groups": 1404,
+      "sampled_row_groups": [
+        43,
+        250,
+        480,
+        749,
+        1072,
+        1317
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 6164275
+    },
+    {
+      "month": "2025-09",
+      "shard": "2025-09/train-00045-of-00062",
+      "path": "data/year=2025/month=09/train-00045-of-00062.parquet",
+      "size_bytes": 1009853235,
+      "git_blob_oid": "5c837d4dc2f61c89015fdc45ab5696f54d1d47d0",
+      "shard_rows": 1404030,
+      "full_row_groups": 1404,
+      "sampled_row_groups": [
+        50,
+        296,
+        673,
+        831,
+        1138,
+        1393
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 6040775
+    },
+    {
+      "month": "2025-09",
+      "shard": "2025-09/train-00060-of-00062",
+      "path": "data/year=2025/month=09/train-00060-of-00062.parquet",
+      "size_bytes": 974628344,
+      "git_blob_oid": "ef96358e33cbf0d4966e0ab710a1285915294464",
+      "shard_rows": 1404030,
+      "full_row_groups": 1404,
+      "sampled_row_groups": [
+        84,
+        310,
+        604,
+        730,
+        1097,
+        1235
+      ],
+      "sampled_rows": 6000,
+      "range_payload_bytes": 5744002
+    }
+  ]
+}

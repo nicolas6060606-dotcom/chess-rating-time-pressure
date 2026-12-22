@@ -1,0 +1,13 @@
+step,excluded,remaining
+Raw sample,0,144000
+Missing or invalid game ID,0,144000
+Missing UTC timestamp or timestamp outside source month,0,144000
+Missing or out-of-range rating,0,144000
+Unresolved or invalid result,202,143798
+Missing or unrecognized rated event,0,143798
+"Event outside Bullet, Blitz and Rapid",2435,141363
+Invalid clock or event/clock speed mismatch,0,141363
+BOT title on either side,356,141007
+Other or missing termination,368,140639
+Duplicate game ID (keep first qualifying row),0,140639
+Time forfeit (kept only for sensitivity analysis),46395,94244

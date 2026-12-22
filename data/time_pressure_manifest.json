@@ -1,0 +1,229 @@
+{
+  "repository": "Lichess/standard-chess-games",
+  "revision": "de4e636eddf568a9394cc01fb0b9e1da04a6babf",
+  "license": "CC0-1.0",
+  "pilot": false,
+  "core_ordered_csv_sha256": "fb480bc1b18dcb3c982639c79fc526b13f85a537955e10c6503844759e2a3c3a",
+  "frame_rows": 48000,
+  "annotation_rows": 4423,
+  "frame_ordered_csv_sha256": "f4236df551a634eb000aafecc9075875fb7204523aa6a026a8854bc0d54b4af0",
+  "annotation_ordered_csv_sha256": "6168fca60f2d89d6ecea6f2b4d276ee6bc8edd023e8a346412ed6f796537843f",
+  "sources": [
+    {
+      "shard": "2025-01/train-00003-of-00072",
+      "path": "data/year=2025/month=01/train-00003-of-00072.parquet",
+      "row_groups": [
+        615,
+        1142
+      ],
+      "range_payload_bytes": 7035255
+    },
+    {
+      "shard": "2025-01/train-00039-of-00072",
+      "path": "data/year=2025/month=01/train-00039-of-00072.parquet",
+      "row_groups": [
+        521,
+        1143
+      ],
+      "range_payload_bytes": 6974281
+    },
+    {
+      "shard": "2025-01/train-00043-of-00072",
+      "path": "data/year=2025/month=01/train-00043-of-00072.parquet",
+      "row_groups": [
+        472,
+        1098
+      ],
+      "range_payload_bytes": 6838847
+    },
+    {
+      "shard": "2025-01/train-00048-of-00072",
+      "path": "data/year=2025/month=01/train-00048-of-00072.parquet",
+      "row_groups": [
+        585,
+        1159
+      ],
+      "range_payload_bytes": 7079488
+    },
+    {
+      "shard": "2025-01/train-00049-of-00072",
+      "path": "data/year=2025/month=01/train-00049-of-00072.parquet",
+      "row_groups": [
+        612,
+        1020
+      ],
+      "range_payload_bytes": 6869612
+    },
+    {
+      "shard": "2025-01/train-00053-of-00072",
+      "path": "data/year=2025/month=01/train-00053-of-00072.parquet",
+      "row_groups": [
+        615,
+        1023
+      ],
+      "range_payload_bytes": 6910387
+    },
+    {
+      "shard": "2025-01/train-00061-of-00072",
+      "path": "data/year=2025/month=01/train-00061-of-00072.parquet",
+      "row_groups": [
+        658,
+        1118
+      ],
+      "range_payload_bytes": 6879799
+    },
+    {
+      "shard": "2025-01/train-00062-of-00072",
+      "path": "data/year=2025/month=01/train-00062-of-00072.parquet",
+      "row_groups": [
+        583,
+        974
+      ],
+      "range_payload_bytes": 7038156
+    },
+    {
+      "shard": "2025-05/train-00005-of-00067",
+      "path": "data/year=2025/month=05/train-00005-of-00067.parquet",
+      "row_groups": [
+        535,
+        999
+      ],
+      "range_payload_bytes": 6842957
+    },
+    {
+      "shard": "2025-05/train-00006-of-00067",
+      "path": "data/year=2025/month=05/train-00006-of-00067.parquet",
+      "row_groups": [
+        515,
+        945
+      ],
+      "range_payload_bytes": 7040313
+    },
+    {
+      "shard": "2025-05/train-00036-of-00067",
+      "path": "data/year=2025/month=05/train-00036-of-00067.parquet",
+      "row_groups": [
+        699,
+        1093
+      ],
+      "range_payload_bytes": 6947813
+    },
+    {
+      "shard": "2025-05/train-00037-of-00067",
+      "path": "data/year=2025/month=05/train-00037-of-00067.parquet",
+      "row_groups": [
+        500,
+        1073
+      ],
+      "range_payload_bytes": 6809576
+    },
+    {
+      "shard": "2025-05/train-00038-of-00067",
+      "path": "data/year=2025/month=05/train-00038-of-00067.parquet",
+      "row_groups": [
+        645,
+        1146
+      ],
+      "range_payload_bytes": 7012050
+    },
+    {
+      "shard": "2025-05/train-00053-of-00067",
+      "path": "data/year=2025/month=05/train-00053-of-00067.parquet",
+      "row_groups": [
+        680,
+        979
+      ],
+      "range_payload_bytes": 6854511
+    },
+    {
+      "shard": "2025-05/train-00061-of-00067",
+      "path": "data/year=2025/month=05/train-00061-of-00067.parquet",
+      "row_groups": [
+        553,
+        1015
+      ],
+      "range_payload_bytes": 6747343
+    },
+    {
+      "shard": "2025-05/train-00062-of-00067",
+      "path": "data/year=2025/month=05/train-00062-of-00067.parquet",
+      "row_groups": [
+        573,
+        1143
+      ],
+      "range_payload_bytes": 6904769
+    },
+    {
+      "shard": "2025-09/train-00002-of-00062",
+      "path": "data/year=2025/month=09/train-00002-of-00062.parquet",
+      "row_groups": [
+        561,
+        1157
+      ],
+      "range_payload_bytes": 7205852
+    },
+    {
+      "shard": "2025-09/train-00003-of-00062",
+      "path": "data/year=2025/month=09/train-00003-of-00062.parquet",
+      "row_groups": [
+        684,
+        1005
+      ],
+      "range_payload_bytes": 7105762
+    },
+    {
+      "shard": "2025-09/train-00012-of-00062",
+      "path": "data/year=2025/month=09/train-00012-of-00062.parquet",
+      "row_groups": [
+        606,
+        982
+      ],
+      "range_payload_bytes": 7061522
+    },
+    {
+      "shard": "2025-09/train-00016-of-00062",
+      "path": "data/year=2025/month=09/train-00016-of-00062.parquet",
+      "row_groups": [
+        693,
+        1058
+      ],
+      "range_payload_bytes": 7212637
+    },
+    {
+      "shard": "2025-09/train-00017-of-00062",
+      "path": "data/year=2025/month=09/train-00017-of-00062.parquet",
+      "row_groups": [
+        650,
+        955
+      ],
+      "range_payload_bytes": 6988953
+    },
+    {
+      "shard": "2025-09/train-00020-of-00062",
+      "path": "data/year=2025/month=09/train-00020-of-00062.parquet",
+      "row_groups": [
+        480,
+        1072
+      ],
+      "range_payload_bytes": 7211013
+    },
+    {
+      "shard": "2025-09/train-00045-of-00062",
+      "path": "data/year=2025/month=09/train-00045-of-00062.parquet",
+      "row_groups": [
+        673,
+        1138
+      ],
+      "range_payload_bytes": 7102041
+    },
+    {
+      "shard": "2025-09/train-00060-of-00062",
+      "path": "data/year=2025/month=09/train-00060-of-00062.parquet",
+      "row_groups": [
+        604,
+        1097
+      ],
+      "range_payload_bytes": 6763588
+    }
+  ]
+}

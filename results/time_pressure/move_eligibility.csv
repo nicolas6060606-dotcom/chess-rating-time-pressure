@@ -1,0 +1,11 @@
+step,plies
+Parsed mainline plies,251293
+First four plies,15252
+Missing adjacent clock,0
+Clock inconsistency,16
+Missing adjacent eval,1096
+Pre-move forced mate,14174
+Extreme centipawn value,0
+Pre-move eval outside +/-300 cp,81879
+Post-move mate (sensitivity only),480
+Primary moves,138396

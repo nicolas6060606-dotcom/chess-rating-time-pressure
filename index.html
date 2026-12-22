@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ratings and time pressure in online chess · Nicolas Zhang</title>
+<meta name="description" content="Two studies of Lichess games in 2025. Explore Elo predictions by rating gap and major evaluation losses by time left.">
+<link rel="stylesheet" href="style.css"><script src="study.js" defer></script><script src="charts.js" defer></script></head>
+<body><nav><a class="brand" href="#top">Nicolas Zhang</a><a href="#ratings">Ratings</a><a href="#time">Clock</a><a href="#methods">Methods</a><a href="https://github.com/nicolas6060606-dotcom/chess-rating-time-pressure">GitHub ↗</a></nav>
+<main id="top"><header><div><small>Online chess &nbsp; / &nbsp; Lichess 2025</small>
+<h1>Before the game,<br>and on the clock.</h1>
+<p class="lead">How well do ratings predict the final score? Once play begins, how often do players make a costly move with seconds left?</p>
+<p>Across 94,244 normally completed games, large favorites scored less than classic Elo expected. In a smaller set of annotated games, major errors were more frequent in the final five seconds.</p>
+<a href="#ratings">Read the two studies ↓</a></div>
+<figure class="case"><div class="casehead"><b>White to move</b><strong>0:04</strong></div>
+<div id="board" role="img" aria-label="Position before White’s 41st move"></div>
+<div class="tabs"><button aria-pressed="true">Before</button><button aria-pressed="false">After 41. Kg1</button><output aria-live="polite"></output></div>
+<figcaption><a href="https://lichess.org/59AQ4Vcm#80">Game 59AQ4Vcm ↗</a> · Evaluation in pawns for White</figcaption></figure></header>
+<section id="ratings"><small>01 &nbsp; / &nbsp; Game outcomes</small><h2>How much is a rating lead worth?</h2>
+<p>In the 1,810 games with a gap above 400 points, the favorite won 1,554, drew 36 and lost 220. Each draw adds half a point. That distinction matters when checking a forecast.</p>
+<div class="numbers"><div>Win rate<b>85.86%</b></div><div>Points earned<b>86.85%</b></div><div>Expected points<b>95.71%</b></div></div>
+<p>Classic Elo overestimated the favorite’s score by <b>8.86 points per 100 games</b> in this group. The approximate 95% interval runs from 7.34 to 10.42. A 400-point lead alone implies about 91%. The larger prediction here comes from averaging individual forecasts across gaps averaging 605 points.</p>
+<figure><h3>White’s points per 100 games</h3><div class="key">● Observed <span>– – Classic Elo</span></div>
+<svg id="plot" role="img" aria-label="White’s observed score and classic Elo expectation at 13 mean rating gaps"></svg>
+<label for="gap">Explore a group by White’s rating minus Black’s</label><input type="range" id="gap" min="0" max="12" value="12">
+<div id="detail" aria-live="polite"></div>
+<figcaption>Each dot sits at its group’s mean gap. Negative gaps favor Black. The headline combines both ends from the favorite’s perspective. <a href="results/gap_calibration.csv">Group data ↓</a></figcaption></figure>
+<h3>What carries over to later games?</h3>
+<p>Across the main sample, Elo reduced mean squared score error by 2.64% compared with always predicting half a point. Lichess ratings come from Glicko-2. Applying the Elo formula here tests a simple benchmark.</p>
+<p>A separate model predicts wins, draws and losses. Trained on January and May, it gave slightly better probabilities in September when color, average rating and clock information joined the rating gap. Lower log loss means the model assigned more probability to the results that occurred, on a geometric average.</p>
+<table><thead><tr><th>September test</th><th>Gap only</th><th>Full model</th></tr></thead><tbody><tr><td>Normal · 31,292</td><td>0.83224</td><td>0.82887</td></tr><tr><td>Including time endings · 46,907</td><td>0.81264</td><td>0.81005</td></tr></tbody></table>
+<p class="note">Compare across each row. The models were fitted separately. How a game ends is known only after play, so the first row describes a selected group.</p>
+<a href="https://github.com/nicolas6060606-dotcom/chess-rating-time-pressure/blob/main/analysis.ipynb">Ratings notebook ↗</a></section>
+<section id="time"><small>02 &nbsp; / &nbsp; Move quality</small><h2>Four seconds to move a king</h2>
+<p>In the <a href="#top">position above</a>, White moved the king from g2 to g1. The archived engine evaluation fell from +0.30 to −4.12 pawns. The drop of 442 centipawns clears this study’s 200-centipawn threshold for a major loss. One move illustrates the measure. It cannot tell us why White played it.</p>
+<figure><h3>Major losses by time left</h3>
+<label for="tier">Mover rating</label> <select id="tier"><option>All ratings</option><option>Below 1400</option><option>1400 to &lt;1800</option><option>1800 and above</option></select>
+<div id="rates" aria-live="polite"></div>
+<figcaption>Dots show unadjusted rates. Lines show pointwise 95% intervals from resampling source files within months. Counts show events / half-moves. <a href="results/time_pressure/rates_by_time_and_rating.csv">Rating groups ↓</a></figcaption></figure>
+<h3>What remains after adjustment?</h3>
+<p>With 0–5 seconds left, 138 of 906 moves (15.23%) met the threshold, compared with 596 of 4,915 (12.13%) with more than 15 and up to 30 seconds. The adjusted <b>odds ratio was 1.44</b> (95% interval 1.13–1.82). This compares odds, defined as probability divided by one minus probability. It does not mean a 44 percentage point increase.</p>
+<p>The next band, over 5 through 15 seconds, had an odds ratio of 1.07 (0.91–1.25) against the same reference. The data leave room for a difference in either direction.</p>
+<details><summary>Model, rating interaction and sensitivity checks</summary>
+<p>Logistic regression adjusts for mover rating, phase, speed, log starting time, increment, signed and absolute evaluation before the move, legal moves, color and month. Game-clustered errors account for repeated moves. Clustering by 24 source files gave an interval of 1.09–1.88 for the shortest band.</p>
+<p>A second model lets the two shortest bands have distinct odds ratios against the >15–30 second band but assumes a common multiplier of 1.23 per 400 additional rating points (1.10–1.37). Stronger players can have lower observed rates and a larger relative contrast at the same time.</p>
+<p>Using 150 or 300 centipawns, including newly conceded mates, or restricting to clocks without increments kept the shortest-band estimate above one. <a href="results/time_pressure/logistic_sensitivity.csv">Sensitivity table ↓</a></p></details>
+<a href="https://github.com/nicolas6060606-dotcom/chess-rating-time-pressure/blob/main/time_pressure.ipynb">Time-pressure notebook ↗</a></section>
+<section id="methods"><small>03 &nbsp; / &nbsp; Methods and limits</small><h2>Which games made it into the study?</h2>
+<p>From 24 archive files, the sample takes 48,000 games each from January, May and September 2025. Speed, rating, result, bot and ending checks leave 140,639 eligible games. Of these, 94,244 carry the Normal label. Sampling short runs of games captures only 29 dates. Players can appear repeatedly.</p>
+<p>The clock study starts with 48,000 of the same records. Only 3,813 of 42,707 eligible non-tournament games had both clock and evaluation tags. Coverage ranged from 5.06% in Bullet to 17.98% in Rapid. After move filters, 3,809 games contributed 138,396 half-moves, including 9,618 major losses.</p>
+<details><summary>How a move enters the sample</summary><p>After the first four half-moves, the player's previous clock reading estimates time available at the start of the turn. It already includes the previous increment. The two adjacent evaluations are read from the mover’s perspective, reversing signs for Black. The main analysis requires consistent clocks, finite scores and a starting position within three pawns of equality. Longer games contribute more observations.</p></details>
+<h3>What I would test next</h3><p>As a chess player, I can spend most of my time finding a defense and still face a difficult choice on the next move. Counting legal moves misses how hard it is to find the only good one. I would compare similar positions reached by the same player with different time remaining. Even then, earlier decisions could influence both time and accuracy.</p>
+<p class="note">This is an observational study of selected online games. The analysis cannot establish that adding time would prevent a mistake.</p>
+<a href="https://github.com/nicolas6060606-dotcom/chess-rating-time-pressure#reproduce-the-project">Data, code and reproduction guide ↗</a></section>
+</main><footer>Public game data from <a href="https://database.lichess.org/">Lichess</a> · CC0<br>OpenAI Codex assisted with code, statistical analysis, review, writing and web development.</footer></body></html>

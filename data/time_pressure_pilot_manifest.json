@@ -1,0 +1,37 @@
+{
+  "repository": "Lichess/standard-chess-games",
+  "revision": "de4e636eddf568a9394cc01fb0b9e1da04a6babf",
+  "license": "CC0-1.0",
+  "pilot": true,
+  "core_ordered_csv_sha256": "fb480bc1b18dcb3c982639c79fc526b13f85a537955e10c6503844759e2a3c3a",
+  "frame_rows": 3000,
+  "annotation_rows": 282,
+  "frame_ordered_csv_sha256": "1bff0140da7566e4537d138b14bc9b4b5282ffa8386e367ca01d0e47052596b6",
+  "annotation_ordered_csv_sha256": "c8488a317a45d58c0f52eee2c9241b6db1ec2b14ab0ed90b41a9fa8b72fd9cc4",
+  "sources": [
+    {
+      "shard": "2025-01/train-00003-of-00072",
+      "path": "data/year=2025/month=01/train-00003-of-00072.parquet",
+      "row_groups": [
+        190
+      ],
+      "range_payload_bytes": 6285278
+    },
+    {
+      "shard": "2025-05/train-00005-of-00067",
+      "path": "data/year=2025/month=05/train-00005-of-00067.parquet",
+      "row_groups": [
+        232
+      ],
+      "range_payload_bytes": 6102462
+    },
+    {
+      "shard": "2025-09/train-00002-of-00062",
+      "path": "data/year=2025/month=09/train-00002-of-00062.parquet",
+      "row_groups": [
+        106
+      ],
+      "range_payload_bytes": 6515906
+    }
+  ]
+}

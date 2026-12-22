@@ -1,0 +1,5 @@
+cohort,comparison,difference,low,high,test_n,test_shards
+Normal + Time forfeit,"Color vs. gap only, log loss",-0.0005772125802651898,-0.0007425473331482805,-0.00041966039464445706,46907,8
+Normal + Time forfeit,"Full vs. gap + color, log loss",-0.0020169601484324785,-0.0024916633779762786,-0.001545954207009291,46907,8
+Normal + Time forfeit,"Full vs. gap only, log loss",-0.0025941727286976687,-0.003102695817943764,-0.002112065853528911,46907,8
+Normal + Time forfeit,"Full vs. Elo, expected-score RMSE",-0.0016339922390844475,-0.0019574928828742745,-0.0013369175860392089,46907,8

@@ -1,0 +1,11 @@
+step,excluded,remaining
+Candidate games,0,48000
+"Invalid ID, date or time",0,48000
+"Outside ordinary rated Bullet, Blitz or Rapid",5042,42958
+Invalid clock or event/clock mismatch,66,42892
+Missing or out-of-range rating,0,42892
+BOT title on either side,107,42785
+Invalid or unresolved result,74,42711
+Other termination,4,42707
+Duplicate ID after eligibility checks,0,42707
+Missing clock or engine tags,38894,3813
